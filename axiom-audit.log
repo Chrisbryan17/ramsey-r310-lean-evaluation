@@ -1,0 +1,32 @@
+../RamseyR310AxiomAudit.lean:170:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'RamseyR310.degree_le_indepNum_of_triangleFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.degree_le_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.antiNeighborhood_cliqueFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.antiNeighborhood_indepNum_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.antiSet_toFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.card_antiSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.degree_ge_five_of_Ramsey39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.not_regular_degree_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.exists_degree_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.degree_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.antiNeighborhood_card_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.exists_root_degree_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.exists_root_antineighborhood_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.exists_root_r39_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.exists_rootCandidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.card_neighborSubtype_eq_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseyR310.GlueData.root_ne_nbr' depends on axioms: [propext, Quot.sound]
+'RamseyR310.GlueData.root_ne_anti' depends on axioms: [propext, Quot.sound]
+'RamseyR310.GlueData.nbr_ne_anti' depends on axioms: [propext, Quot.sound]
+'RamseyR310.GlueData.adj_root_nbr' depends on axioms: [propext, Quot.sound]
+'RamseyR310.GlueData.not_adj_root_anti' depends on axioms: [propext, Quot.sound]
+'RamseyR310.GlueData.not_adj_nbr_nbr' depends on axioms: [propext, Quot.sound]
+'RamseyR310.GlueData.adj_nbr_anti_iff' depends on axioms: [propext, Quot.sound]
+'RamseyR310.GlueData.adj_anti_anti_iff' depends on axioms: [propext, Quot.sound]
+'RamseyR310.GlueData.extensionGraph_has_expected_blocks' depends on axioms: [propext, Quot.sound]

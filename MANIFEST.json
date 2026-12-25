@@ -1,0 +1,54 @@
+{
+  "project": "P-042 Ramsey R(3,10) formalization",
+  "scope": "conditional rooted extension graph reductions; no exact Ramsey value",
+  "source_unchanged": true,
+  "lean_version": "4.29.0-rc8",
+  "lean_commit": "513160ea59dfd60defec325636bbc5215a8a6e7e",
+  "mathlib_commit": "4933b980c2aa7e78c8102ee2c8afaaf0fb790c37",
+  "mathlib_dependency_manifest_sha256": "cbf276e8933ca54c58536129e678d72ed078a8631fab946225e4fad0957aa565",
+  "compile_exit": 0,
+  "axiom_audit_exit": 0,
+  "audited_theorems_lemmas": 25,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": {
+    "LICENSE": {
+      "bytes": 2052,
+      "sha256": "2dd0bc5f907a2bb6b17f05ec259a2d65b958d54aa8dca763c303c12b90fab54f",
+      "gitBlob": "e6f692a1f9a334bb395ee27f9101e6f81e365828"
+    },
+    "NOTICE.md": {
+      "bytes": 999,
+      "sha256": "2a9a57fa5eeb0f4a9e88d5bee02ec056a1d17fef7bb52907600222d824d3b3c9",
+      "gitBlob": "4f166dc85366a7b04906d8fb4b1dd87645546064"
+    },
+    "README.md": {
+      "bytes": 1991,
+      "sha256": "6dbe3a1afa516be451641b76e2e2d88331594ab7b78e5f60b30b56ab8aebe74e",
+      "gitBlob": "895c43b79a006b9fa4428a643513f5822682a78f"
+    },
+    "RamseyR310.lean": {
+      "bytes": 16088,
+      "sha256": "0dba775066a69282934e12712e49bbc25925d71d68b6d04a30fba738a74dc7ca",
+      "gitBlob": "096d38efbcd64d4a6512e43175f179efd1f345c3"
+    },
+    "axiom-audit.log": {
+      "bytes": 2621,
+      "sha256": "7fc41af63a7ef845a613720859cc426333c15a8d6574c0c05668e3f2fd2c0492",
+      "gitBlob": "d23ed4a6a747216aaf87bdc2f684d39b068df678"
+    },
+    "compile.log": {
+      "bytes": 332,
+      "sha256": "ff607bc7b0d11ac58c0898abf2d7f96a5495140d8d6e638944f1a2110b52bde6",
+      "gitBlob": "0054047d250c16ca9cb94551fac8df80a750ff96"
+    },
+    "verify.sh": {
+      "bytes": 1552,
+      "sha256": "4e0f28d5f284d4d86c3d41df590af715d788e398428ea142abf973b87b276182",
+      "gitBlob": "5dc610dd8d28ccc41838f6a2892e1179b6bbc5d4"
+    }
+  }
+}
